@@ -14,7 +14,7 @@ Built at Cal Hacks 2026.
 
 ## Team and my role
 
-Built at Cal Hacks 2026 by a team of three: @claireakinronbi-glitch, @j-huang9 and Pokpong Pongsak.
+Built at Cal Hacks 2026 by a team of four: @claireakinronbi-glitch, @j-huang9, Pokpong Pongsak and Stephanie Sze.
 
 I worked on the app itself:
 - Patient list, patient profiles, Talk screen and conversation log
