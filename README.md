@@ -12,6 +12,16 @@ ICU patients on a ventilator are often fully awake but can't make a sound. Today
 
 Built at Cal Hacks 2026.
 
+## Team and my role
+
+Built at Cal Hacks 2026 by a team of three: @claireakinronbi-glitch, @j-huang9 and Pokpong Pongsak.
+
+I worked on the app itself:
+- Patient list, patient profiles, Talk screen and conversation log
+- Phrase board that patients control by blinking
+- Shared data store and page routing (React + TypeScript)
+- Visual design and the Vercel deployment
+
 ## The user flow
 
 1. Tap **Listen**. The live lip outline glows over the patient's mouth.
